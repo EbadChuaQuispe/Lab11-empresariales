@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vhbnJ0x/uTk=",
+  "success": true,
+  "projectFilePath": "D:\\LAB11\\EbadMiApp\\EbadApp.Application\\EbadApp.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Tecsup\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

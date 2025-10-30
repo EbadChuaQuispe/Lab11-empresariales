@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EbadMiApp", "EbadMiApp\EbadMiApp.csproj", "{915A05CA-F9CE-4896-8E0E-2A6D2F4F913B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EbadApp.Application", "EbadApp.Application\EbadApp.Application.csproj", "{3B3A98C9-4C3A-4B3F-8EE6-12CEDDA33FB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EbadApp.Domain", "EbadApp.Domain\EbadApp.Domain.csproj", "{D4BDFB8A-FE75-43EA-A47F-58991CCB79BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EbadApp.Infrastructure", "EbadApp.Infrastructure\EbadApp.Infrastructure.csproj", "{6A02D8D3-949B-4FBD-AF7D-515398FC196A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{915A05CA-F9CE-4896-8E0E-2A6D2F4F913B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{915A05CA-F9CE-4896-8E0E-2A6D2F4F913B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{915A05CA-F9CE-4896-8E0E-2A6D2F4F913B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{915A05CA-F9CE-4896-8E0E-2A6D2F4F913B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B3A98C9-4C3A-4B3F-8EE6-12CEDDA33FB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B3A98C9-4C3A-4B3F-8EE6-12CEDDA33FB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B3A98C9-4C3A-4B3F-8EE6-12CEDDA33FB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B3A98C9-4C3A-4B3F-8EE6-12CEDDA33FB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4BDFB8A-FE75-43EA-A47F-58991CCB79BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4BDFB8A-FE75-43EA-A47F-58991CCB79BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4BDFB8A-FE75-43EA-A47F-58991CCB79BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4BDFB8A-FE75-43EA-A47F-58991CCB79BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A02D8D3-949B-4FBD-AF7D-515398FC196A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A02D8D3-949B-4FBD-AF7D-515398FC196A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A02D8D3-949B-4FBD-AF7D-515398FC196A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A02D8D3-949B-4FBD-AF7D-515398FC196A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

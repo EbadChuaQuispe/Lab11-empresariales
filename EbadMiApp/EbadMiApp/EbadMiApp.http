@@ -1,0 +1,6 @@
+@EbadMiApp_HostAddress = http://localhost:5288
+
+GET {{EbadMiApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
